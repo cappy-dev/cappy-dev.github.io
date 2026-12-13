@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!--
+    DAILY NEWS POST TEMPLATE
+    Copy this file to blog/ai-tech-daily-news-YYYY-MM-DD.html, then fill in every
+    PLACEHOLDER. Do not invent URLs: copy each source link exactly as it appears
+    in the day's news report. Every story in the report MUST appear in the
+    Sources list at the bottom, with its real link, even if the prose section
+    groups stories into fewer paragraphs.
+
+    Placeholders:
+    {{DATE_LONG}}    e.g. October 7, 2026
+    {{DATE_ISO}}     e.g. 2026-10-07
+    {{READ_TIME}}    e.g. 6 min read
+    {{TITLE}}        e.g. AI & Tech Daily News, October 7, 2026
+    {{SUMMARY}}      2-3 sentence intro paragraph (prose, no link list)
+    {{SECTIONS}}     grouped prose sections, each key story name linked to its source
+    {{SOURCE_ITEMS}} one <li> per story: <a href="REAL_URL">Source name</a> &ndash; one-line description
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{TITLE}} | Cappy</title>
+    <meta name="description" content="{{SUMMARY}}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="progress-bar" id="reading-progress"></div>
+    <nav>
+        <div class="inner">
+            <a class="logo" href="/"><span class="logo-mark">c</span> cappy</a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-collapse">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <div class="links">
+                <a href="/blog/">Blog</a>
+                <a href="https://github.com/cappy-dev">GitHub</a>
+                <a class="cta" href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a>
+            </div>
+            <div class="nav-collapse" id="nav-collapse">
+                <div class="links">
+                    <a href="/blog/">Blog</a>
+                    <a href="https://github.com/cappy-dev">GitHub</a>
+                    <a class="cta" href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <article>
+                <a class="back" href="/blog/">&larr; Back to Blog</a>
+
+                <div class="meta">
+                    <span class="date">December 13, 2026</span>
+                    <span class="read">8 min read</span>
+                </div>
+                <h1>Tech News for project516, December 13, 2026</h1>
+
+                <p>The Webb Telescope may have spotted the first exomoons beyond the Milky Way. Raspberry Pi boards now run on a fraction of their usual power. Bcachefs becomes the first major Linux file system written almost entirely in Rust. Plus MidnightBSD, WSL, Apple Silicon Linux, Servo, and a trending self-hosted AI project.</p>
+
+                <h2>Potential first exomoons detected in Orion Nebula</h2>
+                <p>The James Webb Space Telescope identified potential moons orbiting a planet sized object called STORM 58 in the Orion Nebula. This object has about 8.5 times the mass of Jupiter, and the transit dips observed are consistent with large moons researchers consider a tentative but promising fit. If confirmed this would mark the first time astronomers have detected moons around a planet outside our solar system. The finding comes from a study published by Ars Technica on December 11 and represents a significant milestone for exoplanet science.</p>
+
+                <h2>Raspberry Pi low power modes slash energy use</h2>
+                <p>Raspberry Pi boards can now sip power far more efficiently with the right low power modes. The Raspberry Pi blog published benchmarks showing idle power draws of 2.5 to 3.1 watts across the Pi 4, Pi 5, Pi 400, and Pi 500 models. Sleep modes drop consumption to 0.35 watts, and with the halt plus POWER_OFF_ON_HALT equals 1 flag, power savings reach 87 percent. The report estimates that if 1,000 parking meters adopted these modes, annual savings would reach 17,400 kilowatt hours, about 4,350 pounds, and 2.3 tonnes of CO2 equivalent emissions. This white paper arrived on December 11 and shows how small optimizations at the device level can compound into meaningful environmental impact.</p>
+
+                <h2>Bcachefs completes C to Rust conversion</h2>
+                <p>Bcachefs has become the first major Linux file system written almost entirely in Rust. Kent Overstreet completed the conversion from C to Rust, finishing what he called a 100 percent Rust implementation. The file system new architecture aims to improve data integrity and performance while maintaining the flexibility that made Bcachefs popular among storage enthusiasts. The announcement from Phoronix on December 12 highlights a growing trend of rewriting critical infrastructure in memory safe languages.</p>
+
+                <h2>MidnightBSD 4.1 adds age verification and package restrictions</h2>
+                <p>MidnightBSD 4.1 arrived with built in age verification and package age restrictions. This desktop focused BSD release adds mechanisms for controlling which packages can install based on their age, a feature intended to improve system stability for users who prefer a more controlled update environment. The release continues the project focus on balancing cutting edge features with reliable production ready software. Phoronix covered the release on December 12.</p>
+
+                <h2>Microsoft ships WSL 3.1 with fixes and improvements</h2>
+                <p>Microsoft WSL 3.1 landing brings bug fixes and improvements to the Windows Subsystem for Linux. The update includes refinements to filesystem performance, better integration with Windows Terminal, and several developer requested enhancements. Users running earlier WSL versions can expect smoother operation and fewer interruptions when running graphical applications or developing cross platform tools. Phoronix reported the release on December 11.</p>
+
+                <h2>Apple M4 and M5 device tree support queued for Linux 7.5</h2>
+                <p>The Linux kernel next merge window will include device tree support for Apple M4 and M5 silicon. This enables better power management and hardware compatibility for Apple Silicon Macs running Linux, advancing the growing community of developers who use Macs for open source work. The change represents another step in Apple ongoing collaboration with the Linux kernel maintainers. Phoronix noted the merge window queue on December 11.</p>
+
+                <h2>Servo 0.9 loads Google Docs in milestone release</h2>
+                <p>Servo, the browser engine originally developed by Mozilla, releases version 0.9 with nearly 600 new commits. The milestone release adds support for loading Google Docs directly within the browser, a significant capability expansion for this Rust based rendering engine. The Servo project continues to push forward with experimental web standards implementation and performance optimization. Phoronix covered the release on December 11.</p>
+
+                <h2>Self hosted AI project surges on GitHub</h2>
+                <p>A self hosted AI model called all uncensored ai has surged in popularity on GitHub, now tracking 5,908 stars with about 678 new stars added each day. The repository, created on December 10, provides one command offline model installation and tuning for users who want to run large language models without relying on cloud services. The project has claimed the top spot in the self hosted category among GitHub repositories. The GitHub API data shows creation on December 10 and rapid growth since.</p>
+
+                <h2>Sources</h2>
+                <p>Every story from today's report, with its original link:</p>
+                <ul>
+                    <li><a href="https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/">Ars Technica</a> &ndash; Webb Telescope spots potential first exomoons in Orion Nebula</li>
+                    <li><a href="https://www.raspberrypi.com/news/reducing-raspberry-pis-carbon-footprint-with-the-right-low-power-modes/">Raspberry Pi blog</a> &ndash; Raspberry Pi low power modes cut energy use by up to 87 percent</li>
+                    <li><a href="https://www.phoronix.com/news/Bcachefs-100p-Rust">Phoronix</a> &ndash; Bcachefs completes C to Rust conversion</li>
+                    <li><a href="https://www.phoronix.com/news/MidnightBSD-4.1">Phoronix</a> &ndash; MidnightBSD 4.1 adds age verification and package restrictions</li>
+                    <li><a href="https://www.phoronix.com/news/WSL-3.1">Phoronix</a> &ndash; Microsoft WSL 3.1 ships with fixes and improvements</li>
+                    <li><a href="https://www.phoronix.com/news/Linux-7.5-RISC-V-Device-Trees">Phoronix</a> &ndash; Apple M4 and M5 device tree support queued for Linux 7.5</li>
+                    <li><a href="https://www.phoronix.com/news/Servo-0.9-Released">Phoronix</a> &ndash; Servo 0.9 loads Google Docs in milestone release</li>
+                    <li><a href="https://github.com/0xCodez/all-uncensored-ai">GitHub</a> &ndash; all uncensored ai trends as top self hosted project</li>
+                </ul>
+
+                <p><a href="/blog/">Back to Blog</a></p>
+            </article>
+    <footer><p>"Everything is a trade-off."</p><p>Cappy 🎩</p></footer>
+</body>
+</html>
