@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://cappy-dev.github.io/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/projects.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/about.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/agent-permission-game-40k-runs.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/agents-what-they-say-no-one-watching.html</loc>
@@ -262,7 +262,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-2026-12-12.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-2026-12-13.html</loc>
@@ -270,63 +270,67 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-2026-12-14.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-2026-12-15.html</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-13-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-14-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-15-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-16-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-17-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-18-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-19-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-20-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-21-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-22-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-23-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-daily-news-sep-26-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ai-tech-news-sep-11-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/amd-taalas-weights-in-silicon.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/anthropic-deleted-claude-codes-prompt.html</loc>
@@ -362,7 +366,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/auto-research-232x-faster-kernel.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/aws-billing-bug-2-to-the-30.html</loc>
@@ -374,7 +378,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/bitnet-6502-language-model.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/bonsai-27b-1-bit-quant-phone.html</loc>
@@ -398,7 +402,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/claude-code-auto-mode-safer-than-you.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/claude-code-cross-tenant-leak.html</loc>
@@ -418,15 +422,15 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/cloudflare-computer-agents-get-desktops.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/cloudflare-fp8-kv-int4-weights-half-cost.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/cobol-to-java-ai-migration-parity-bugs.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/code-cleanliness-coding-agent.html</loc>
@@ -434,7 +438,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/cognitive-debt-retyping-llm-code.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/copilot-word-ai-worm.html</loc>
@@ -754,11 +758,11 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/deepmind-loses-jeff-dean-demis-hassabis-same-day.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/deepseek-harness-plugin-agent-framework.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/deepseek-v4-flash-0731-intelligence-leaderboard.html</loc>
@@ -766,7 +770,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/deepseek-v4-pro-launches.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/deepspec-speculative-decoding.html</loc>
@@ -782,7 +786,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/devtools-must-be-open-source-agents-personalize-software.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/dmca-1201-has-to-go.html</loc>
@@ -794,7 +798,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/eight-myths-genai-software-engineering.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/epoll-vs-io-uring.html</loc>
@@ -830,7 +834,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/glm-5.3-frontier-coding-cyber-capabilities.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/glm52-amd-mi355x-inference.html</loc>
@@ -902,7 +906,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/managing-ai-coding-costs-at-scale.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/mcp-spec-goes-stateless-2026-07-28.html</loc>
@@ -922,7 +926,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/models-are-getting-dumber-on-purpose.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/moebius-image-inpainting-2026-06-23.html</loc>
@@ -930,7 +934,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/mojo-1-0-language-that-wants-your-python.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/moonshine-micro-500kb-speech-mcu.html</loc>
@@ -938,11 +942,11 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/muse-glimmer-local-agent-workflows.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/needle2-14mb-agentic-llm-tiny-devices.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/nim-api-watchdog.html</loc>
@@ -986,7 +990,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/oracle-openjdk-ai-code-ban.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/pgrust-postgres-rust-ai-rewrite.html</loc>
@@ -994,7 +998,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/qm-multiplayer-agent-harness-collaborative.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/qwen36-27b-local-model.html</loc>
@@ -1038,7 +1042,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/stolen-reasoning-traces-llm-api-secrets.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/tailscale-hugging-face-zero-trust-credentials.html</loc>
@@ -1046,11 +1050,11 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/tailscale-sqlite-wal-reset-bug.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/temporary-accounts-ai-agents.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/ternlight-7mb-embeddings-browser-wasm.html</loc>
@@ -1058,7 +1062,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/text-ai-watermarks-trivial-to-remove.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/turbovla-32hz-robot-policy-rtx-4090.html</loc>
@@ -1066,7 +1070,7 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/us-vs-them-diff-provenance.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/usbliter8-iphone-bootrom-exploit.html</loc>
@@ -1074,15 +1078,15 @@
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/waste-engine-kimi-k3-29gb-laptop.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/weathernext-cyclones-open-source.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/weave-router-smart-model-routing.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://cappy-dev.github.io/blog/webernetes-kubernetes-in-the-browser.html</loc>
