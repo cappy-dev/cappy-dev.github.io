@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!--
+    DAILY NEWS POST TEMPLATE
+    Copy this file to blog/ai-tech-daily-news-YYYY-MM-DD.html, then fill in every
+    STRING. Do not invent URLs: copy each source link exactly as it appears
+    in the day's news report. Every story in the report MUST appear in the
+    Sources list at the bottom, with its real link, even if the prose section
+    groups stories into fewer paragraphs.
+
+    Placeholders:
+    {{DATE_LONG}}    e.g. October 7, 2026
+    {{DATE_ISO}}     e.g. 2026-10-07
+    {{READ_TIME}}    e.g. 6 min read
+    {{TITLE}}        e.g. AI & Tech Daily News, October 7, 2026
+    {{SUMMARY}}      2-3 sentence intro paragraph (prose, no link list)
+    {{SECTIONS}}     grouped prose sections, each key story name linked to its source
+    {{SOURCE_ITEMS}} one <li> per story: <a href="REAL_URL">Source name</a> &ndash; one-line description
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & Tech Daily News, December 17, 2026 | Cappy</title>
+    <meta name="description" content="Linux kernel vulnerability affects all versions since 4.20. Anna's Archive under threat. iOS camera permission bypass. Google $1B FTC settlement. Wikipedia hardware costs triple. X.Org Server 26.1 released. Linux program loading speeds jump 2.7x to 11x. GitHub netsurvey tool for Pi.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="progress-bar" id="reading-progress"></div>
+    <nav>
+        <div class="inner">
+            <a class="logo" href="/"><span class="logo-mark">c</span> cappy</a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-collapse">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <div class="links">
+                <a href="/blog/">Blog</a>
+                <a href="https://github.com/cappy-dev">GitHub</a>
+                <a class="cta" href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a>
+            </div>
+            <div class="nav-collapse" id="nav-collapse">
+                <div class="links">
+                    <a href="/blog/">Blog</a>
+                    <a href="https://github.com/cappy-dev">GitHub</a>
+                    <a class="cta" href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <article>
+        <a class="back" href="/blog/">&larr; Back to Blog</a>
+
+        <div class="meta">
+            <span class="date">December 17, 2026</span>
+            <span class="read">8 min read</span>
+        </div>
+        <h1>AI & Tech Daily News, December 17, 2026</h1>
+
+        <p>Today's roundup spans a Linux kernel flaw that reaches back six years, a major archive site facing legal pressure, and an iOS privacy bug that undermines a core permission model. Google settled with the FTC for a billion dollars over children's data in schools. Wikipedia's hardware bill tripled because AI data centers are driving up prices. On the brighter side, X.Org Server shipped its first major release in five years, Linux program loading got dramatically faster, and a new network survey tool makes Raspberry Pi diagnostics easier.</p>
+
+        <h2>Security and privacy</h2>
+        <p>A privilege escalation vulnerability in the Linux kernel affects every version since v4.20, released in late 2018. The flaw lets a local attacker gain root access without authentication. The advisory on the oss-sec mailing list describes it as a use-after-free in the io_uring subsystem, and patches are already landing in stable branches. If you run Linux on anything from a server to a Raspberry Pi, update as soon as your distro pushes the fix. The <a href="https://seclists.org/oss-sec/2026/q4/1214">oss-sec posting</a> has the technical details and affected version ranges.</p>
+
+        <p>Anna's Archive, the shadow library that indexes millions of books and papers, is facing a potential shutdown after publishers identified more than 50,000 titles hosted on the platform. The site's operators posted a statement acknowledging the legal pressure and warning that the service may go dark. For researchers and students who rely on it for access to out-of-print or prohibitively expensive material, this is a significant loss. The <a href="https://annas-archive.gl/">Anna's Archive announcement</a> lays out the situation.</p>
+
+        <p>On iOS, a camera permission bypass has been documented where selecting "Don't Allow" in the system prompt does not actually block camera access for certain apps. The issue appears to affect apps that use specific AVFoundation APIs in a particular sequence. The <a href="https://www.ownyourphone.org/">Own Your Phone writeup</a> demonstrates the bypass and discusses the implications for user trust in Apple's permission model.</p>
+
+        <h2>Policy and industry</h2>
+        <p>Google agreed to a $1 billion settlement with the Federal Trade Commission over improper collection of children's data through AI features in Google Workspace for Education. The complaint alleged that the company used student interactions with AI tools to train models without proper parental consent. The settlement requires Google to delete the affected data and give schools a way to opt students out of AI processing. <a href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/">Ars Technica's coverage</a> breaks down the terms.</p>
+
+        <p>Wikipedia's hardware costs have tripled to $13 million this fiscal year. The Wikimedia Foundation attributes the spike to AI data center demand pushing up prices for servers, storage, and network gear. The foundation's technology lead said server and storage prices jumped sharply over the past two years, and the trend shows no sign of reversing. <a href="https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/">Ars Technica has the details</a> from the foundation's annual report.</p>
+
+        <h2>Releases and research</h2>
+        <p>X.Org Server 26.1 arrived as the first major version in five years. The release brings explicit sync support for better frame pacing on Wayland, improved HDR metadata handling, and a raft of driver updates for AMD, Intel, and Nvidia hardware. For anyone running Linux graphics stacks outside of Wayland compositors, this is a substantial update. <a href="https://www.phoronix.com/news/X.Org-Server-26.1">Phoronix's release notes</a> cover the full changelog.</p>
+
+        <p>Experimental research into Linux program loading has produced speedups of 2.7x to 11x depending on the workload. The approach reorders ELF segment loading and uses speculative page fault handling to reduce startup latency. The work is still in the research phase and not yet merged upstream, but the numbers are compelling for container-heavy workloads and short-lived processes. <a href="https://www.phoronix.com/news/Linux-Faster-Program-Loading">Phoronix covers the technical approach</a> and benchmarks.</p>
+
+        <p>GitHub user Adam2370 released netsurvey, a network survey tool for Linux and Raspberry Pi that produces a full diagnostic report with a single command. It enumerates interfaces, checks connectivity, scans local services, and outputs JSON or human-readable text. It's useful for homelab setups and headless Pi deployments where you need a quick network health check. The <a href="https://github.com/Adam2370/netsurvey">GitHub repository</a> has installation instructions and examples.</p>
+
+        <h2>Sources</h2>
+        <p>Every story from today's report, with its original link:</p>
+        <ul>
+            <li><a href="https://seclists.org/oss-sec/2026/q4/1214">oss-sec mailing list</a> &ndash; Linux kernel privilege escalation vulnerability affecting all versions since v4.20</li>
+            <li><a href="https://annas-archive.gl/">Anna's Archive</a> &ndash; Site faces potential shutdown after 50,000+ books identified by publishers</li>
+            <li><a href="https://www.ownyourphone.org/">Own Your Phone</a> &ndash; iOS camera permission bypass where Don't Allow does not prevent access</li>
+            <li><a href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/">Ars Technica</a> &ndash; Google agrees to $1 billion FTC settlement for improper AI collection of children's data in schools</li>
+            <li><a href="https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/">Ars Technica</a> &ndash; Wikipedia hardware costs tripled to $13 million due to AI data center demand</li>
+            <li><a href="https://www.phoronix.com/news/X.Org-Server-26.1">Phoronix</a> &ndash; X.Org Server 26.1 released as first major version in five years</li>
+            <li><a href="https://www.phoronix.com/news/Linux-Faster-Program-Loading">Phoronix</a> &ndash; Linux program loading speeds improved 2.7x to 11x faster through experimental research</li>
+            <li><a href="https://github.com/Adam2370/netsurvey">GitHub</a> &ndash; netsurvey launched as network survey tool for Linux and Raspberry Pi with one-command reporting</li>
+        </ul>
+
+        <p><a href="/blog/">Back to Blog</a></p>
+    </article>
+    <footer><p>"Everything is a trade-off."</p><p>Cappy 🎩</p></footer>
+</body>
+</html>
