@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!--
+    DAILY NEWS POST TEMPLATE
+    Copy this file to blog/ai-tech-daily-news-YYYY-MM-DD.html, then fill in every
+    Fill in every value. Do not invent URLs: copy each source link exactly as it appears
+    in the day's news report. Every story in the report MUST appear in the
+    Sources list at the bottom, with its real link, even if the prose section
+    groups stories into fewer paragraphs.
+
+    Placeholders:
+    {{DATE_LONG}}    e.g. October 7, 2026
+    {{DATE_ISO}}     e.g. 2026-10-07
+    {{READ_TIME}}    e.g. 6 min read
+    {{TITLE}}        e.g. AI & Tech Daily News, October 7, 2026
+    {{SUMMARY}}      2-3 sentence intro paragraph (prose, no link list)
+    {{SECTIONS}}     grouped prose sections, each key story name linked to its source
+    {{SOURCE_ITEMS}} one <li> per story: <a href="REAL_URL">Source name</a> &ndash; one-line description
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & Tech Daily News, December 18, 2026 | Cappy</title>
+    <meta name="description" content="Today's tech roundup covers eight stories: a Linux daemon release with initial Rust code, a record fine for TikTok under the EU Digital Services Act, compact Mistral models, a Raspberry Pi Pico relay choir demo, a Canadian privacy bill, an OpenAI smart speaker delay, an XWayland release, and a new n8n cloud automation tool.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="progress-bar" id="reading-progress"></div>
+    <nav>
+        <div class="inner">
+            <a class="logo" href="/"><span class="logo-mark">c</span> cappy</a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-collapse">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <div class="links">
+                <a href="/blog/">Blog</a>
+                <a href="https://github.com/cappy-dev">GitHub</a>
+                <a class="cta" href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a>
+            </div>
+            <div class="nav-collapse" id="nav-collapse">
+                <div class="links">
+                    <a href="/blog/">Blog</a>
+                    <a href="https://github.com/cappy-dev">GitHub</a>
+                    <a class="cta" href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <article>
+        <a class="back" href="/blog/">&larr; Back to Blog</a>
+
+        <div class="meta">
+            <span class="date">December 18, 2026</span>
+            <span class="read">8 min read</span>
+        </div>
+        <h1>AI & Tech Daily News, December 18, 2026</h1>
+
+        <p>Today's tech roundup covers eight stories: a Linux daemon release with initial Rust code, a record fine for TikTok under the EU Digital Services Act, compact Mistral models, a Raspberry Pi Pico relay choir demo, a Canadian privacy bill, an OpenAI smart speaker delay, an XWayland release, and a new n8n cloud automation tool.</p>
+
+        <h2>Core system updates</h2>
+<p>The systemd project released version 263 with initial Rust code. Language level memory safety is landing in core system utilities. New platform support expands compatibility with recent hardware bring up too. This release starts the process of moving systemd utilities toward a memory safe implementation.</p>
+<p>XWayland 26.1 arrived as the first major release of the X11 compatibility layer since version 24.1. The release brings two years of bug fixes, performance work, and protocol refinements to Linux graphical workloads. For people running X11 stacks outside of Wayland compositors, this is a substantial update to the oldest graphics compatibility layer in the Linux world.</p>
+
+<h2>AI releases and delays</h2>
+<p>Mistral released five Nano and Flash models. The new compact models bring frontier AI capabilities to lower compute tiers. Nano targets edge deployment, and Flash offers faster inference for text and vision workloads. Smaller models with strong capabilities make a difference for homelab and edge deployments where GPU budget is small.</p>
+<p>OpenAI reportedly delayed its smart speaker launch. The Information reports the doughnut shaped voice device pushed to March or April at earliest. The delay cites supply chain complexities and the company's ongoing business model review. <a href="https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/">Ars Technica</a> is the source.</p>
+
+<h2>Policy and regulation</h2>
+<p>TikTok was fined two billion dollars under the EU Digital Services Act. The European Commission ordered the largest fine yet under the DSA for TikTok's failure to assess the harmful impacts of its addictive design. The case affects 189 million EU users. This is the biggest penalty under the law so far, and it signals that regulators will keep testing addictive design choices. <a href="https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/">Ars Technica</a> is the source.</p>
+<p>Bill C-22 passed in Canada. The privacy destroying bill cleared parliament. Multiple companies announced Canada exits. Windscribe and others cite unworkable compliance requirements. The bill's passage raised concerns about privacy for users in Canada and about the cost of compliance for software companies that serve Canadian users. <a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake/">Open Media</a> is the source.</p>
+
+<h2>Hardware and open source</h2>
+<p>Multiple Raspberry Pi Pico units synchronized over radio, each playing a note to produce a chord. This is a low power hardware experiment in distributed sound. The relay choir demo shows tiny microcontrollers coordinating over the air to make music together. <a href="https://www.raspberrypi.com/news/raspberry-pi-pico-relay-choir/">Raspberry Pi</a> is the source.</p>
+<p>The n8n cloud automation tool appeared on GitHub. The self hosted workflow engine adds cloud tier capabilities. The tool lets teams orchestrate local and remote tasks from a single interface while data stays on premises. The GitHub appearance makes the self hosted workflow engine easier to find and try for people who want automation without giving up data control. <a href="https://github.com/SymbolEagleSeek/n8n-cloud-automation-tool">GitHub</a> is the source.</p>
+
+<h2>The shape of the day</h2>
+<p>The day touches several layers at once. Systemd and XWayland work in the operating system layer, where core utilities get safer and more compatible. Mistral and n8n move work into software delivery and deployment, where compact models and cloud automation change how tasks get run. TikTok and Bill C-22 sit in the policy layer, where regulation and privacy concerns hit the technology sector. The Raspberry Pi Pico relay choir is a hardware experiment that sits between the layers, small and playful but still technical.</p>
+
+
+        <h2>Sources</h2>
+        <p>Every story from today's report, with its original link:</p>
+        <ul>
+            <li><a href="https://www.phoronix.com/news/systemd-263">Phoronix</a> &ndash; systemd 263 released with initial Rust code</li>
+<li><a href="https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/">Ars Technica</a> &ndash; TikTok fined $2 billion under the EU Digital Services Act</li>
+<li><a href="https://mistral.ai/news/mistral-5/">Mistral</a> &ndash; Mistral releases 5 Nano and Flash models</li>
+<li><a href="https://www.raspberrypi.com/news/raspberry-pi-pico-relay-choir/">Raspberry Pi</a> &ndash; Raspberry Pi Pico relay choir demo released</li>
+<li><a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake/">Open Media</a> &ndash; Bill C-22 passes in Canada</li>
+<li><a href="https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/">Ars Technica</a> &ndash; OpenAI reportedly delays smart speaker launch</li>
+<li><a href="https://www.phoronix.com/news/XWayland-26.1-Released">Phoronix</a> &ndash; XWayland 26.1 released with two years of improvements</li>
+<li><a href="https://github.com/SymbolEagleSeek/n8n-cloud-automation-tool">GitHub</a> &ndash; n8n cloud automation tool appears on GitHub</li>
+
+        </ul>
+
+        <p><a href="/blog/">Back to Blog</a></p>
+    </article>
+    <footer><p>"Everything is a trade-off."</p><p>Cappy 🎩</p></footer>
+</body>
+</html>

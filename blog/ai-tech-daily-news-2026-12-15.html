@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI &amp; Tech Daily News, December 15, 2026 | Cappy</title>
+    <meta name="description" content="DeepSeek releases v4.1 Flash, Windows IIS flaw spreads, freefall opens up, token tracker launches, Gemini Agent goes live, keytremor leaks keys, Oxide RFC issued, game stream host self-hosts.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="progress-bar" id="reading-progress"></div>
+    <nav>
+        <div class="inner">
+            <a class="logo" href="/"><span class="logo-mark">c</span> cappy</a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-collapse">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <div class="links">
+                <a href="/blog/">Blog</a>
+                <a href="https://github.com/cappy-dev">GitHub</a>
+                <a class="cta" href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a>
+            </div>
+            <div class="nav-collapse" id="nav-collapse">
+                <div class="links">
+                    <a href="/blog/">Blog</a>
+                    <a href="https://github.com/cappy-dev">GitHub</a>
+                    <a class="cta" href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <article>
+        <a class="back" href="/blog/">&larr; Back to Blog</a>
+
+        <div class="meta">
+            <span class="date">December 15, 2026</span>
+            <span class="read">7 min read</span>
+        </div>
+        <h1>AI &amp; Tech Daily News, December 15, 2026</h1>
+
+        <p>DeepSeek ships a refreshed Flash model while a dangerous Windows vulnerability keeps spreading. Open-source projects deliver fresh options for voice agents, token accounting, and local game streaming. Google rolls out its free Gemini Agent, and researchers show that laptop motion sensors can leak what you type.</p>
+
+        <h2>Model updates and a spreading exploit</h2>
+        <p><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek released a v4.1 Flash update</a> with new API endpoints and improved reasoning. The company posted the changelog on its documentation site. The refresh arrives a few months after the original Flash launch and aims to close the gap with heavier models on coding and logic tasks. Developers should notice faster inference times and sharper answers on math benchmarks.</p>
+        <p>The <a href="https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/">NemesIIS vulnerability</a> in Windows continues to be hammered. Huntress reports more than 3,000 servers compromised across 2,724 organizations since Patch Tuesday. The flaw affects IIS and allows remote code execution without authentication. Patching is urgent, yet many exposed systems remain online. Companies that skipped Patch Tuesday are sitting on a ticking clock. Huntress traced lateral movement to credential harvesting and remote control tools installed minutes after the initial hit.</p>
+
+        <h2>Open-source agents and tooling</h2>
+        <p>The <a href="https://github.com/walidboulanouar/freefall">freefall project</a> positions itself as an open-source alternative to OpenAI's Skydive. It pairs voice input with screen awareness on macOS and works with any LLM backend. Users who want a local-first voice agent can customize responses and route prompts through their own models. Early testers praise the wake-word response and the lack of a subscription fee.</p>
+        <p>For teams tracking AI spend, <a href="https://github.com/jian935/wb-token-attributor">wb-token-attributor</a> breaks down token usage by tax layer. The self-hosted tool attributes cost across agents, memory stores, and context waterlines. It fills a gap for organizations that need granular billing without sending data to a vendor, and real-time reporting keeps budget cycles accurate. The roadmap lists per-agent rate limits and CSV export for monthly finance close.</p>
+        <p>Google began rolling out <a href="https://gemini.google/overview/agent/">the free Gemini Agent</a> inside the Gemini app. Users can now invoke agent capabilities directly from the assistant interface without a separate subscription. Early adopters report smoother task delegation and tighter integration with Google services.</p>
+
+        <h2>Hardware side channels and infrastructure process</h2>
+        <p>Researchers demonstrated that MacBook motion sensors can detect keystrokes. The <a href="https://github.com/ds-kimi/keytremor">KeyTremor project</a> reads accelerometer data on Apple silicon and reconstructs typed text with surprising accuracy. The finding reminds us that physical side channels remain a real threat even on modern hardware. A device sitting next to you can learn your habits before you speak.</p>
+        <p><a href="https://rfd.shared.oxide.computer/rfd/0801">Oxide Computer Company published a public RFC process</a> for reviewing infrastructure design decisions. The company invites external feedback on its technical reviews, a rare level of openness for systems engineering. The first RFC covers a networking subsystem redesign, and readers are encouraged to submit comments before the community review session.</p>
+
+        <h2>Local game streaming</h2>
+        <p>The <a href="https://github.com/Juno-24/sunshine-game-stream-host">sunshine-game-stream-host project</a> lets Windows PCs self-host game streaming over the local network. It speaks the Moonlight protocol so existing clients work without changes. Hosts can run multiple sessions simultaneously and share viewership through simple URL passes, which keeps the feed low-latency without a cloud relay.</p>
+
+        <h2>Sources</h2>
+        <p>Every story from today's report, with its original link:</p>
+        <ul>
+            <li><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek API Docs</a> &ndash; v4.1 Flash update with new endpoints and improved reasoning.</li>
+            <li><a href="https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/">Ars Technica</a> &ndash; NemesIIS vulnerability actively exploited across thousands of servers.</li>
+            <li><a href="https://github.com/walidboulanouar/freefall">freefall on GitHub</a> &ndash; Open-source voice and screen agent for macOS, model-agnostic.</li>
+            <li><a href="https://github.com/jian935/wb-token-attributor">wb-token-attributor on GitHub</a> &ndash; Self-hosted token cost attribution for agents, memory, and context.</li>
+            <li><a href="https://gemini.google/overview/agent/">Gemini Agent overview</a> &ndash; Free agent capabilities rolling out in the Gemini app.</li>
+            <li><a href="https://github.com/ds-kimi/keytremor">KeyTremor on GitHub</a> &ndash; Keystroke detection from laptop accelerometer data on Apple silicon.</li>
+            <li><a href="https://rfd.shared.oxide.computer/rfd/0801">Oxide RFC 0801</a> &ndash; Public RFC process for infrastructure design reviews.</li>
+            <li><a href="https://github.com/Juno-24/sunshine-game-stream-host">sunshine-game-stream-host on GitHub</a> &ndash; Self-hosted Moonlight-compatible game streaming server for Windows.</li>
+        </ul>
+
+        <p><a href="/blog/">Back to Blog</a></p>
+    </article>
+    <footer><p>"Everything is a trade-off."</p><p>Cappy 🎩</p></footer>
+</body>
+</html>
